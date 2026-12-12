@@ -1,0 +1,56 @@
+[
+  {
+    "id": "leonidaloader",
+    "name": "LeonidaLoader",
+    "filename": "LeonidaLoader_v0.6.elf",
+    "url": "https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/LeonidaLoader_v0.6.elf",
+    "source": "https://discord.gg/B9w7YzKU6",
+    "description": "GTA VI mod menu",
+    "last_update": "2026-12-04",
+    "version": "v0.6",
+    "category": "Games",
+    "checksum": "c4024da2a8e6e1958fb61c83de31e1427ddce7d9740f81f20db515cd6a8dccf0"
+  },
+  {
+    "id": "auto-mvfg120",
+    "name": "auto-mvfg120",
+    "filename": "auto-mvfg120_v0.9.elf",
+    "url": "https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/auto-mvfg120_v0.9.elf",
+    "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+    "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/auto-mvfg120.elf",
+    "asset_pattern": "^auto-mvfg",
+    "description": "Frame generation (autoloader) for PS5 and PS5 Pro",
+    "last_update": "2026-12-08",
+    "version": "v0.9",
+    "category": "Games",
+    "checksum": "b951778e8807ce9f00bb077ce418446aa9c10b4f4e3f8f6ddc8b99704ecd514e"
+  },
+  {
+    "id": "mvfg120",
+    "name": "mvfg120",
+    "filename": "mvfg120_v0.9.elf",
+    "url": "https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/mvfg120_v0.9.elf",
+    "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+    "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/mvfg120.elf",
+    "asset_pattern": "^mvfg",
+    "description": "Frame generation for PS5 and PS5 Pro",
+    "last_update": "2026-12-08",
+    "version": "v0.9",
+    "category": "Games",
+    "checksum": "9ea7dc8d72bfd69d8af258e4e6bc70401ab44d97318438b01f9c64a8f011ffb0"
+  },
+  {
+    "id": "fwprobe",
+    "name": "fwprobe",
+    "filename": "fwprobe_v0.9.elf",
+    "url": "https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/fwprobe_v0.9.elf",
+    "source": "https://github.com/Swordpdf/ps5-mvfg/releases",
+    "source_direct": "https://github.com/Swordpdf/ps5-mvfg/releases/download/v0.9/fwprobe.elf",
+    "asset_pattern": "^fwprobe",
+    "description": "Standalone diagnostics for mvfg120 frame generation (compatibility checks)",
+    "last_update": "2026-12-08",
+    "version": "v0.9",
+    "category": "Monitoring & Debugging",
+    "checksum": "69b754e7c988f09a32b1cc53861460e375e034a3ec37cee9594d0b2173e64e58"
+  }
+]

@@ -13,8 +13,11 @@ from datetime import datetime
 
 JSON_FILE = "payloads.json"
 PAYLOADS_DIR = "payloads"
-BASE_URL = "https://github.com/itsPLK/ps5-payloads-mirror/releases/download/payloads-mirror"
+MIRROR_REPO = os.environ.get("GITHUB_REPOSITORY", "tamarindmonkey/ps5-payloads-mirror")
+MIRROR_OWNER, MIRROR_NAME = MIRROR_REPO.split("/", 1)
+BASE_URL = f"https://github.com/{MIRROR_OWNER}/{MIRROR_NAME}/releases/download/payloads-mirror"
 STATS_FILE = "download_stats.json"
+CUSTOM_PAYLOADS_FILE = "custom_payloads.json"
 
 def get_repo_info(url):
     # Extract domain, owner and repo from various Git URL formats
@@ -159,8 +162,8 @@ If you have suggestions for a new payload to be added or if there's an important
 
 
 def get_mirror_assets():
-    owner = "itsPLK"
-    repo = "ps5-payloads-mirror"
+    owner = MIRROR_OWNER
+    repo = MIRROR_NAME
     try:
         cmd = ["gh", "api", f"repos/{owner}/{repo}/releases/tags/payloads-mirror"]
         result = subprocess.run(cmd, capture_output=True, text=True)
@@ -173,8 +176,8 @@ def get_mirror_assets():
 
 def cleanup_and_record_stats():
     print("\nChecking for stale release assets to record stats and clean up...")
-    owner = "itsPLK"
-    repo = "ps5-payloads-mirror"
+    owner = MIRROR_OWNER
+    repo = MIRROR_NAME
     
     try:
         payloads = load_catalog()
@@ -230,12 +233,34 @@ def cleanup_and_record_stats():
         print(f"Error cleaning up release assets: {e}")
 
 
+def merge_custom_payloads(payloads):
+    if not os.path.exists(CUSTOM_PAYLOADS_FILE):
+        return payloads
+    with open(CUSTOM_PAYLOADS_FILE, "r", encoding="utf-8") as f:
+        custom_entries = json.load(f)
+    by_id = {p.get("id"): i for i, p in enumerate(payloads) if p.get("id")}
+    for entry in custom_entries:
+        cid = entry.get("id")
+        if cid not in by_id:
+            payloads.append(dict(entry))
+            by_id[cid] = len(payloads) - 1
+        elif not get_repo_info(entry.get("source", ""))[1]:
+            # Manual (non-GitHub) payload: keep custom_payloads.json authoritative while preserving icons
+            existing = payloads[by_id[cid]]
+            merged = dict(entry)
+            if existing.get("icon_key") and "icon_key" not in merged:
+                merged["icon_key"] = existing["icon_key"]
+            payloads[by_id[cid]] = merged
+    return payloads
+
+
 def update_payloads(target_name=None):
     os.makedirs(PAYLOADS_DIR, exist_ok=True)
     if not os.path.exists(JSON_FILE):
         print(f"Error: {JSON_FILE} not found.")
         return
     payloads = load_catalog()
+    payloads = merge_custom_payloads(load_catalog())
 
     mirror_assets = get_mirror_assets()
 

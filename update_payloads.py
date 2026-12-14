@@ -9,6 +9,7 @@ import os
 import zipfile
 import tempfile
 import shutil
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 
 def detect_mirror_repo():
@@ -59,7 +60,30 @@ def get_repo_info(url):
         return domain, owner, repo
     return None, None, None
 
+RELEASE_CACHE = {}
+MAX_PARALLEL_LOOKUPS = 8
+
 def get_latest_release(domain, owner, repo):
+    key = (domain, owner, repo)
+    if key not in RELEASE_CACHE:
+        RELEASE_CACHE[key] = fetch_latest_release(domain, owner, repo)
+    return RELEASE_CACHE[key]
+
+def prefetch_latest_releases(payloads):
+    """Fetch each unique source repo's latest release concurrently, once."""
+    repos = set()
+    for item in payloads:
+        domain, owner, repo = get_repo_info(item.get("source") or "")
+        if owner:
+            repos.add((domain, owner, repo))
+    repos = sorted(repos - RELEASE_CACHE.keys())
+    if not repos:
+        return
+    with ThreadPoolExecutor(max_workers=MAX_PARALLEL_LOOKUPS) as pool:
+        for key, release in zip(repos, pool.map(lambda r: fetch_latest_release(*r), repos)):
+            RELEASE_CACHE[key] = release
+
+def fetch_latest_release(domain, owner, repo):
     try:
         if domain == "github.com":
             cmd = ["gh", "api", f"repos/{owner}/{repo}/releases/latest"]
@@ -281,7 +305,11 @@ def update_payloads(target_name=None):
         return
     payloads = merge_custom_payloads(load_catalog())
 
-    mirror_assets = get_mirror_assets()
+    targets = [p for p in payloads if not target_name or p.get("name") == target_name]
+    with ThreadPoolExecutor(max_workers=1) as pool:
+        mirror_future = pool.submit(get_mirror_assets)
+        prefetch_latest_releases(targets)
+        mirror_assets = mirror_future.result()
 
     updated = False
     for item in payloads:

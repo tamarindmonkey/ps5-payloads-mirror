@@ -27,11 +27,10 @@ jobs:
 
       - name: Create and Update payloads-mirror Release
         run: |
-          # Create release if it doesn't exist
-          gh release create payloads-mirror --title "Payloads Mirror" --notes "Automated mirror of payloads." || true
-
-          # Upload all payload binaries
+          # Upload new/updated payload binaries (only touches the release when something changed)
           if [ -d "payloads" ] && [ "$(ls -A payloads)" ]; then
+            gh release view payloads-mirror >/dev/null 2>&1 || \
+              gh release create payloads-mirror --title "Payloads Mirror" --notes "Automated mirror of payloads."
             echo "Uploading payloads to release..."
             gh release upload payloads-mirror payloads/* --clobber
           else

@@ -10,13 +10,11 @@ import zipfile
 import tempfile
 import shutil
 from datetime import datetime
-from update_payloads import update_readme
+from update_payloads import update_readme, MIRROR_REPO, BASE_URL
 from icon_utils import convert_image_to_data_uri
 
 JSON_FILE = "payloads.json"
 PAYLOADS_DIR = "payloads"
-MIRROR_REPO = os.environ.get("GITHUB_REPOSITORY", "tamarindmonkey/ps5-payloads-mirror")
-BASE_URL = f"https://github.com/{MIRROR_REPO}/releases/download/payloads-mirror"
 
 def get_repo_info(url):
     match = re.search(r"https?://([^/]+)/([^/]+)/([^/]+)", url)

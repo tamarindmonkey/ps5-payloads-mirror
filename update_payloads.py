@@ -11,9 +11,29 @@ import tempfile
 import shutil
 from datetime import datetime
 
+def detect_mirror_repo():
+    env_repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    if "/" in env_repo:
+        return env_repo
+    try:
+        repo_dir = os.path.dirname(os.path.abspath(__file__))
+        result = subprocess.run(
+            ["git", "remote", "get-url", "origin"],
+            cwd=repo_dir,
+            capture_output=True,
+            text=True,
+            check=True,
+        )
+        match = re.search(r"[:/]([^/:]+)/([^/]+?)(?:\.git)?/?$", result.stdout.strip())
+        if match:
+            return f"{match.group(1)}/{match.group(2)}"
+    except Exception:
+        pass
+    return "tamarindmonkey/ps5-payloads-mirror"
+
 JSON_FILE = "payloads.json"
 PAYLOADS_DIR = "payloads"
-MIRROR_REPO = os.environ.get("GITHUB_REPOSITORY", "tamarindmonkey/ps5-payloads-mirror")
+MIRROR_REPO = detect_mirror_repo()
 MIRROR_OWNER, MIRROR_NAME = MIRROR_REPO.split("/", 1)
 BASE_URL = f"https://github.com/{MIRROR_OWNER}/{MIRROR_NAME}/releases/download/payloads-mirror"
 STATS_FILE = "download_stats.json"

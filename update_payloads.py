@@ -135,7 +135,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 
 ## Support & Suggestions
 
-If you have suggestions for a new payload to be added or if there's an important issue with some payload, please report them in the [Issues section](https://github.com/itsPLK/ps5-payloads-mirror/issues/new).
+If you have suggestions for a new payload to be added or if there's an important issue with some payload, please report them in the [Issues section](https://github.com/{MIRROR_OWNER}/{MIRROR_NAME}/issues/new).
 """
 
     if not os.path.exists(readme_path):
@@ -259,7 +259,6 @@ def update_payloads(target_name=None):
     if not os.path.exists(JSON_FILE):
         print(f"Error: {JSON_FILE} not found.")
         return
-    payloads = load_catalog()
     payloads = merge_custom_payloads(load_catalog())
 
     mirror_assets = get_mirror_assets()

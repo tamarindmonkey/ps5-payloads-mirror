@@ -86,5 +86,13 @@
   "ps5upload_v13.1.44.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-19"
+  },
+  "BFpilot_v0.4.4.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-20"
+  },
+  "ps5upload_v13.1.45.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-20"
   }
 }

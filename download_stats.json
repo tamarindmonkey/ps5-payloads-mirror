@@ -142,5 +142,17 @@
   "WelcomeHubActivator_v1.2.0.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-23"
+  },
+  "ps5upload_v13.1.56.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-23"
+  },
+  "PSWloader_v1.3.31.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-23"
+  },
+  "ShadowMountPlus_1.7beta12.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-23"
   }
 }

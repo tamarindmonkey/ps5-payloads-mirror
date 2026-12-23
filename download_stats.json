@@ -134,5 +134,13 @@
   "ps5upload_v13.1.55.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-23"
+  },
+  "ps5-dump-forge_v0.7.1.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-23"
+  },
+  "WelcomeHubActivator_v1.2.0.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-23"
   }
 }

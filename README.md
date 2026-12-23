@@ -7,7 +7,7 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v13.1.55` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-22` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.55.elf) |
+| **ps5upload** | `v13.1.56` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-23` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v13.1.56.elf) |
 | **ps5-dump-forge** | `v0.7.1` | A toolkit for working with PS5 game dumps | `2026-12-22` | [Source](https://github.com/quer3q/ps5-dump-forge/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-dump-forge_v0.7.1.elf) |
 | **ps5-web-file-manager** | `v1.18` | A file manager for PS5 with a web UI | `2026-12-22` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.18.elf) |
 | **onionHEN** | `v1.0.0-beta10` | A homebrew enabler and Toolbox for jailbroken PS5 consoles, built on etaHEN | `2026-12-21` | [Source](https://github.com/aydencharles/onionHEN/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/onionHEN_v1.0.0-beta10.elf) |

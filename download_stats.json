@@ -170,5 +170,9 @@
   "PSWloader_v1.4.1.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-24"
+  },
+  "LeonidaLoader_v0.6.elf": {
+    "download_count": 2,
+    "deleted_at": "2026-12-24"
   }
 }

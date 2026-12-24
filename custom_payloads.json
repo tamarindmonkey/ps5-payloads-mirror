@@ -2,14 +2,14 @@
   {
     "id": "leonidaloader",
     "name": "LeonidaLoader",
-    "filename": "LeonidaLoader_v0.6.elf",
-    "url": "https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/LeonidaLoader_v0.6.elf",
+    "filename": "LeonidaLoader_v0.7.1.elf",
+    "url": "https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/LeonidaLoader_v0.7.1.elf",
     "source": "https://discord.gg/B9w7YzKU6",
     "description": "GTA VI mod menu",
-    "last_update": "2026-12-04",
-    "version": "v0.6",
+    "last_update": "2026-12-19",
+    "version": "v0.7.1",
     "category": "Games",
-    "checksum": "c4024da2a8e6e1958fb61c83de31e1427ddce7d9740f81f20db515cd6a8dccf0"
+    "checksum": "c9742632003c7fa05a2c5fd17c2bd7265b35b3653144b91c15c639babd41abbc"
   },
   {
     "id": "auto-mvfg120",

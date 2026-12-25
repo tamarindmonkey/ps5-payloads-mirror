@@ -186,5 +186,21 @@
   "ps5upload_v14.0.1.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-24"
+  },
+  "garlic-savemgr_v2.0.8.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
+  },
+  "PrefBar_v0.4.0.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
+  },
+  "PSWloader_v1.4.11.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-25"
+  },
+  "zftpd_v1.7.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-25"
   }
 }

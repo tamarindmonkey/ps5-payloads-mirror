@@ -222,5 +222,17 @@
   "PSWloader_v1.4.14.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-25"
+  },
+  "ps5upload_v14.0.4.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "PSWloader_v1.4.15.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
+  },
+  "zftpd_1.7.2.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-26"
   }
 }

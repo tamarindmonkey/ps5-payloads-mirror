@@ -262,5 +262,13 @@
   "PSWloader_v1.4.2.elf": {
     "download_count": 0,
     "deleted_at": "2026-12-26"
+  },
+  "CheatRunner_v0.18.1.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-27"
+  },
+  "kstuff-ng_v1.05.elf": {
+    "download_count": 1,
+    "deleted_at": "2026-12-27"
   }
 }

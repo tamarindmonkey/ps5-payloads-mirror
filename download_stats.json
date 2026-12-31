@@ -366,5 +366,13 @@
   "ps5-disk-space-analyzer_v1.6.2.elf": {
     "download_count": 1,
     "deleted_at": "2026-12-30"
+  },
+  "garlic-savemgr_v2.0.15.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-31"
+  },
+  "ps5upload_v14.0.20.elf": {
+    "download_count": 0,
+    "deleted_at": "2026-12-31"
   }
 }

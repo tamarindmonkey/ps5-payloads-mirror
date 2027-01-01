@@ -7,9 +7,10 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 <!-- PAYLOADS_START -->
 | Payload | Version | Description | Last Updated | Source | Download |
 | --- | --- | --- | --- | --- | --- |
-| **ps5upload** | `v14.0.21` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2026-12-31` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.21.elf) |
+| **ps5upload** | `v14.0.23` | Fast, reliable transfers from your computer to your PS5 (requires PC app) | `2027-01-01` | [Source](https://github.com/phantomptr/ps5upload/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/ps5upload_v14.0.23.elf) |
+| **garlic-savemgr** | `v2.0.20` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2027-01-01` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.20.elf) |
 | **PSWloader** | `v1.4.4` | Boots a custom UEFI to run Windows 11 natively on PS5 | `2026-12-31` | [Source](https://github.com/mr-Native/PSWloader/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/PSWloader_v1.4.4.elf) |
-| **garlic-savemgr** | `v2.0.16` | PS5 save decrypt/encrypt/browse with embedded web UI. | `2026-12-30` | [Source](https://github.com/earthonion/garlic-savemgr/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/garlic-savemgr_v2.0.16.elf) |
+| **etaHEN** | `3.0B` | AIO HEN payload | `2026-12-31` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_3.0B.elf) |
 | **zftpd** | `v1.9.0` | Zero-copy FTP/HTTP Server | `2026-12-30` | [Source](https://github.com/seregonwar/zftpd/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/zftpd_v1.9.0.elf) |
 | **ps5-web-file-manager** | `v1.19` | A file manager for PS5 with a web UI | `2026-12-30` | [Source](https://github.com/owendswang/ps5-web-file-manager/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/ps5-web-file-manager_v1.19.elf) |
 | **NeoEnabler** | `v0.9.1` | Allows PS4 games with no PS4 Support to receive patches via illusionyy's ps-patch-system that can unlock higher resolutions | `2026-12-30` | [Source](https://github.com/gasb07/NeoEnabler/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/NeoEnabler_v0.9.1.elf) |
@@ -52,7 +53,6 @@ This repository contains an automated mirror of useful payloads for the PlayStat
 | **klogsrv** | `v0.9` | A simple socket server that redirects /dev/klog to sockets connected on port 3232 | `2026-08-02` | [Source](https://github.com/ps5-payload-dev/klogsrv/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/klogsrv_v0.9.elf) |
 | **Lapy-JB-Daemon** | `v1.2` | Standalone homebrew jailbreak daemon for PS5. Mimics etaHEN's jailbreak-on-demand API. | `2026-06-01` | [Source](https://github.com/itsPLK/PS5-Lapy-JB-Daemon/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/Lapy-JB-Daemon_v1.2.elf) |
 | **BackPork** | `0.1` | Lets you sideload system libraries into PS5 games | `2026-04-30` | [Source](https://github.com/BestPig/BackPork/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/BackPork_0.1.elf) |
-| **etaHEN** | `2.5B` | AIO HEN payload | `2025-12-25` | [Source](https://github.com/etaHEN/etaHEN/releases) | [Download](https://github.com/tamarindmonkey/ps5-payloads-mirror/releases/download/payloads-mirror/etaHEN_2.5B.bin) |
 <!-- PAYLOADS_END -->
 
 ## Support & Suggestions
